@@ -1,0 +1,11 @@
+streamlit         # Frontend interface
+openai            # LLM & embeddings
+PyPDF2            # PDF parsing
+pinecone          # Pinecone client
+python-dotenv     # Optional: load API keys from .env
+tiktoken          # Tokenizer for OpenAI models
+numpy             # For vector operations
+
+
+
+
